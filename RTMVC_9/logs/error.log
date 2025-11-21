@@ -1,0 +1,15 @@
+[11-Nov-2025 15:11:35 UTC] Exception: Class "BaseModel" not found in C:\laragon\www\Punya orang\RTMVC_9\app\Models\WargaModel.php on line 4
+[11-Nov-2025 15:31:54 UTC] Exception: Class "BaseModel" not found in C:\laragon\www\RTMVC_9\app\Models\UserModel.php on line 3
+[11-Nov-2025 15:31:58 UTC] Exception: Class "BaseModel" not found in C:\laragon\www\RTMVC_9\app\Models\UserModel.php on line 3
+[11-Nov-2025 15:33:39 UTC] Exception: Class "BaseModel" not found in C:\laragon\www\RTMVC_9\app\Models\UserModel.php on line 3
+[11-Nov-2025 15:33:41 UTC] Exception: Class "BaseModel" not found in C:\laragon\www\RTMVC_9\app\Models\UserModel.php on line 3
+[11-Nov-2025 15:33:52 UTC] Exception: Class "BaseModel" not found in C:\laragon\www\RTMVC_9\app\Models\UserModel.php on line 3
+[11-Nov-2025 15:33:53 UTC] Exception: Class "BaseModel" not found in C:\laragon\www\RTMVC_9\app\Models\UserModel.php on line 3
+[11-Nov-2025 16:23:04 UTC] Fatal error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'sistem_rt.iuran' doesn't exist
+[11-Nov-2025 16:23:07 UTC] Fatal error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'sistem_rt.iuran' doesn't exist
+[11-Nov-2025 16:23:38 UTC] Fatal error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'sistem_rt.iuran' doesn't exist
+[11-Nov-2025 16:24:26 UTC] Fatal error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'sistem_rt.iuran' doesn't exist
+[12-Nov-2025 05:39:58 UTC] Fatal error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'sistem_rt.iuran' doesn't exist
+[12-Nov-2025 05:41:00 UTC] Fatal error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'sistem_rt.iuran' doesn't exist
+[12-Nov-2025 05:42:16 UTC] Fatal error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'sistem_rt.iuran' doesn't exist
+[12-Nov-2025 05:42:32 UTC] Fatal error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'sistem_rt.iuran' doesn't exist
